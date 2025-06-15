@@ -4,7 +4,7 @@ const Banner = () => {
     return (
         <div>
             <div className="carousel w-full mt-[50px]">
-                {/* Slide 1 */}
+                {/* Slide  1 */}
                 <div id="slide1" className="carousel-item relative w-full">
                     <div className="bg-green-200 w-full flex items-center justify-center h-[300px] sm:h-[400px] md:h-[500px] px-4 sm:px-8 text-center">
                         <div>
